@@ -1,1 +1,0 @@
-# **Vítej na Wiki Stránce!**
