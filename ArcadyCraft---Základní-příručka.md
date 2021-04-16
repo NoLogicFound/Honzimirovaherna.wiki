@@ -1,3 +1,6 @@
+`Tato stránka není dokončená a může se kdykoliv změnit.`
+
+
 # ArcadyCraft
 
 ## Co a jak mám dělat abych se připojil
